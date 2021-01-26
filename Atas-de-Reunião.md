@@ -9,6 +9,6 @@
 
 ### Deliberações
 
-* Fica criada o grupo de estudos sobre comunicação com reuniões e datas próprias, mas cujas deliberações estão diretamente relacionadas ao Cuida.
+* Fica criado o grupo de estudos sobre comunicação com reuniões e datas próprias, mas cujas deliberações estão diretamente relacionadas ao Cuida.
 
 ***
