@@ -4,10 +4,10 @@
 - [x] Cor
 - [x] Tipografia
 - [x] Espaçamento
-- [ ] Formas e bordas (aguardando desenvolvimento)
+- [x] Formas e bordas
 - [ ] Iconografia (aguardando desenvolvimento)
 - [ ] Voz e tom (aguardando desenvolvimento)
-- [ ] Animação / transição# 
+- [ ] Animação / transição
 - [ ] Ilustrações
 
 ### Padrões funcionais
