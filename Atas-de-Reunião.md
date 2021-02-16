@@ -22,6 +22,7 @@
    * Script implementado de publicação automática no NPM;
    * Tags criadas para melhor classificar os pull resquests;
    * Template de pull request atualizado;
+   * Wiki do projeto criada;
 
 ### Deliberações
 
