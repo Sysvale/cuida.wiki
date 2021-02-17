@@ -1,4 +1,3 @@
-# MiniRoadmap
 
 ### Padrões perceptivos
 - [x] Cor
