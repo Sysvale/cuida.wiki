@@ -1,5 +1,6 @@
 * [19/01/2021](https://github.com/Sysvale/cuida/wiki/_new#19012021)
-* [16/02/2021](https://github.com/Sysvale/cuida/wiki/_new#16022021) 
+* [16/02/2021](https://github.com/Sysvale/cuida/wiki/_new#16022021)
+* [02/03/2021](https://github.com/Sysvale/cuida/wiki/_new#02032021)
 ***
 
 ## 19/01/2021
@@ -27,5 +28,19 @@
 ### Deliberações
 
 * Discutir com o time posteriormente a viabilidade de tornar as reuniões quinzenais.
+
+## 02/03/2021
+
+### Pauta
+
+* Reunião curta de alinhamento sobre:
+   * Periodicidade das reuniões;
+   * Tornar as atividades do design system histórias a serem inseridas no backlog;
+   * Wiki do projeto criada;
+
+### Deliberações
+
+* Criar poll sobre a periodicidade das reuniões.
+* Alinhamento com o PO sobre inserção de atividades do design system no backlog.
 
 ***
