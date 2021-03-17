@@ -4,7 +4,7 @@
 - [x] Tipografia
 - [x] Espaçamento
 - [x] Formas e bordas
-- [ ] Iconografia (aguardando desenvolvimento)
+- [x] Iconografia
 - [ ] Voz e tom (aguardando desenvolvimento)
 - [ ] Animação / transição
 - [ ] Ilustrações
