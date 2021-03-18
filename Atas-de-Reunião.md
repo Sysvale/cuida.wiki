@@ -52,7 +52,7 @@
 
 ### Deliberações
 
-* Criação de uma discussão no repositório para definição das melhorias que estarão presentes na v2.0.0 do Cuida. A discussão estará aberta por 15 dias, momento a partir do qual fecharemos a discussão e iniciaremos os planos de implementação;
+* Criação de uma [discussão](https://github.com/Sysvale/cuida/discussions/144) no repositório para definição das melhorias que estarão presentes na v2.0.0 do Cuida. A discussão estará aberta por 15 dias, momento a partir do qual fecharemos a discussão e iniciaremos os planos de implementação;
 * As reuniões do Design System passam a ocorrer nas terças da segunda semana das sprints, às 10:30;
 * Foi criada atividade para passar para o Figma os componentes presentes no Cuida.
 
