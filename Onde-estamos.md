@@ -6,6 +6,7 @@
 - [x] Formas e bordas
 - [x] Iconografia
 - [ ] Voz e tom (aguardando desenvolvimento)
+- [ ] Sombras
 - [ ] Animação / transição
 - [ ] Ilustrações
 
