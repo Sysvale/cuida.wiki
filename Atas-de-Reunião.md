@@ -2,6 +2,8 @@
 * [16/02/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#16022021)
 * [02/03/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#02032021)
 * [16/03/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#02032021)
+* [30/03/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30032021)
+* [13/04/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#13042021)
 ***
 
 ## 19/01/2021
@@ -56,4 +58,25 @@
 * As reuniões do Design System passam a ocorrer nas terças da segunda semana das sprints, às 10:30;
 * Foi criada atividade para passar para o Figma os componentes presentes no Cuida.
 
+## 30/03/2021
+
+### Pauta
+
+* Fechamento da discussão no github sobre as modificações na versão v2.0.0 do Cuida;
+* Criação de issues a partir das sugestões acatadas na discussão;
+* Atribuição das issues aos membros do time para início dos trabalhos
+
+### Deliberações
+
+* Definição de 1 mês de prazo para fechamento e integração da v2.0.0;
+
+## 13/04/2021
+
+### Pauta
+
+* Reunião curta para acompanhamento do andamento das atividades da v2.0.0;
+
+### Deliberações
+
+* Nenhuma deliberação realizada;
 ***
