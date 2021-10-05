@@ -98,10 +98,10 @@
 
 ### Pauta
 
-* Discussão sobre ilustrações;
+* Discussão sobre issues para o Hacktober Pest;
 
 ### Deliberações
 
-* Retomada de escrita das atas de reunião de maneira rotativa entre os membros participantes
+* Vamos participar do Hacktober Pest resolvendo as issues abertas do Cuida.
 ***
 
