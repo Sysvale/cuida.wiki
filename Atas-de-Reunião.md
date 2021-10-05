@@ -4,6 +4,7 @@
 * [16/03/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#02032021)
 * [30/03/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30032021)
 * [13/04/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#13042021)
+* [21/09/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#21092021)
 ***
 
 ## 19/01/2021
@@ -79,4 +80,17 @@
 ### Deliberações
 
 * Nenhuma deliberação realizada;
+
+
+## 21/09/2021
+
+### Pauta
+
+* Discussão sobre ilustrações;
+* Criação de moodboard das ilustrações;
+
+### Deliberações
+
+* Retomada de escrita das atas de reunião de maneira rotativa entre os membros participantes
 ***
+
