@@ -5,10 +5,10 @@
 - [x] Espaçamento
 - [x] Formas e bordas
 - [x] Iconografia
-- [ ] Voz e tom (aguardando desenvolvimento)
+- [ ] Voz e tom
 - [ ] Sombras
 - [ ] Animação / transição
-- [ ] Ilustrações
+- [ ] Ilustrações (em desenvolvimento)
 
 ### Padrões funcionais
 - [ ] Botões
