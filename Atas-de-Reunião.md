@@ -117,8 +117,10 @@
 
 ### Deliberações
 
-* Vamos participar do Hacktober Pest resolvendo as issues abertas do Cuida;
-* Iremos corrigir inconsistências (das cores) do Cuida no Figma;
-* Decidimos procurar referências das ilustrações (empty states, etc) em nossos produtos (Lucas e Rafael);
-* Ajustaremos a nova paleta de cores, verificando contraste e acessibilidade (Rafael, Geissy e João Paulo);
+>> OBS.: As deliberações são continuação da última reunião pois não foram concluídas as atividades.
+
+* Resolver as issues abertas do Cuida para o Hacktober Pest;
+* Corrigir inconsistências (das cores) do Cuida no Figma;
+* Procurar referências das ilustrações (empty states, etc) em nossos produtos (Lucas e Rafael);
+* Ajustar a nova paleta de cores, verificando contraste e acessibilidade (Rafael, Geissy e João Paulo);
 ***
