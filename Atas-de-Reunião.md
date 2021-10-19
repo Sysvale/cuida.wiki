@@ -117,7 +117,7 @@
 
 ### Deliberações
 
->> OBS.: As deliberações são continuação da última reunião pois não foram concluídas as atividades.
+> OBS.: As deliberações são continuação da última reunião pois não foram concluídas as atividades.
 
 * Resolver as issues abertas do Cuida para o Hacktober Pest;
 * Corrigir inconsistências (das cores) do Cuida no Figma;
