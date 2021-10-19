@@ -6,6 +6,7 @@
 * [13/04/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#13042021)
 * [21/09/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#21092021)
 * [05/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#05102021)
+* [19/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#19102021)
 ***
 
 ## 19/01/2021
@@ -108,3 +109,16 @@
 * Ajustaremos a nova paleta de cores, verificando contraste e acessibilidade (Rafael, Geissy e João Paulo);
 ***
 
+## 19/10/2021
+
+### Pauta
+
+* Apresentação do chromatic;
+
+### Deliberações
+
+* Vamos participar do Hacktober Pest resolvendo as issues abertas do Cuida;
+* Iremos corrigir inconsistências (das cores) do Cuida no Figma;
+* Decidimos procurar referências das ilustrações (empty states, etc) em nossos produtos (Lucas e Rafael);
+* Ajustaremos a nova paleta de cores, verificando contraste e acessibilidade (Rafael, Geissy e João Paulo);
+***
