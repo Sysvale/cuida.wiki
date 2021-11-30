@@ -7,6 +7,7 @@
 * [21/09/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#21092021)
 * [05/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#05102021)
 * [19/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#19102021)
+* [30/11/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30112021)
 ***
 
 ## 19/01/2021
@@ -123,4 +124,31 @@
 * Corrigir inconsistências (das cores) do Cuida no Figma;
 * Procurar referências das ilustrações (empty states, etc) em nossos produtos (Lucas e Rafael);
 * Ajustar a nova paleta de cores, verificando contraste e acessibilidade (Rafael, Geissy e João Paulo);
+***
+
+## 30/11/2021
+
+### Pauta
+
+* Discussão sobre sombras;
+* Erros encontrados no Cuida;
+
+> OBS.: Os trabalhos acerca de ilustrações foram pausados por enquanto 
+
+### Deliberações
+
+* Resolver o problema da exportação dos ícones (Lucas, Tássio);
+* Resolver o problema das dependências (Eliaquim, Rafael);
+* Atualizar cores do Cuida no figma (João Paulo, Geissy e Vítor);
+* Pesquisar usos de sombra no Cidade Saudável (Lucas, João Paulo);
+* Pesquisar usos de sombra no Trelássio (João Paulo);
+* Pesquisar usos de sombra no Insider (Patrícia);
+* Pesquisar usos de sombra no Operação Co-vida (Tássio, Adson);
+* Pesquisar usos de sombra nos apps ACS/ACE/Prontuário (Lucas, Eliaquim);
+* Pesquisar referências de utilização de sombras em outros DS (Geissy, Rafael);
+* Pesquisar artigos sobre sombreamento (Lucas, João Paulo);
+* Pesquisar imagens de componentes em interfaces (Tássio, Hosana, Eliaquim).
+
+
+> Outros problemas relatados foram: Empty State com exibição quebrada e padrões de código CSS.
 ***
