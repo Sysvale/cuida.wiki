@@ -8,6 +8,7 @@
 * [05/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#05102021)
 * [19/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#19102021)
 * [30/11/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30112021)
+* [15/12/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#15122021)
 ***
 
 ## 19/01/2021
@@ -151,4 +152,16 @@
 
 
 > Outros problemas relatados foram: Empty State com exibição quebrada e padrões de código CSS.
+***
+
+## 15/12/2021
+
+### Pauta
+
+* Verificação de status das tarefas de sombras;
+* Sugestão de criação de seção na documentação do Cuida tratando da possibilidade de utilização do projeto a partir de um branch específico.
+
+### Deliberações
+
+* Disponibilização dos resultados das pesquisas em arquivo compartilhado no Figma.
 ***
