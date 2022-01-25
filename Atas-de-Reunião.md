@@ -9,6 +9,7 @@
 * [19/10/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#19102021)
 * [30/11/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30112021)
 * [15/12/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#15122021)
+* [25/01/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#25012022)
 ***
 
 ## 19/01/2021
@@ -164,4 +165,18 @@
 ### Deliberações
 
 * Disponibilização dos resultados das pesquisas em arquivo compartilhado no Figma.
+***
+
+## 25/01/2022
+
+### Pauta
+
+* Apresentação dos tokens de sombreamento;
+* Apresentação do sysvale-show para o pessoal do front.
+
+### Deliberações
+
+* Implementação dos tokens de sombreamento;
+* Criação da documentação de sombreamento;
+* Refinamento da parte visual do sombreamento.
 ***
