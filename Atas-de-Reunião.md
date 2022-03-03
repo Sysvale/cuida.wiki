@@ -10,6 +10,7 @@
 * [30/11/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#30112021)
 * [15/12/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#15122021)
 * [25/01/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#25012022)
+* [03/03/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#03032022)
 ***
 
 ## 19/01/2021
@@ -179,4 +180,17 @@
 * Implementação dos tokens de sombreamento;
 * Criação da documentação de sombreamento;
 * Refinamento da parte visual do sombreamento.
+***
+
+## 03/03/2022
+
+### Pauta
+
+* Discutimos sobre voz e tom e media kit;
+* Apresentação de um loading usando a logo do CS
+
+### Deliberações
+
+* Ficou decidido estudar o material sobre voz e tom;
+* Publicar o componente de loading no cuida;
 ***
