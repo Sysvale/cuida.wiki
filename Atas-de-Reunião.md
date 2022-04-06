@@ -206,8 +206,7 @@
 ### Deliberações
 
 * Recomendações de uso de acordo com o arquétipo (Mari)
-* Criar o manual de uso do logo (JP)
-* Componente de loading (Adson)
-* Criar media kit - (Mari)
-* Subir componente de loading (Adson)
+* Criar o manual de uso do logo (JP e Vitor)
+* Componente de loading (Adson, Hosana, Patrícia e Lukyta)
+* Criar media kit - (JP, Vitor, Lukyta)
 ***
