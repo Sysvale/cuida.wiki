@@ -208,5 +208,5 @@
 * Recomendações de uso de acordo com o arquétipo (Mari)
 * Criar o manual de uso do logo (JP e Vitor)
 * Componente de loading (Adson, Hosana, Patrícia e Lukyta)
-* Criar media kit - (JP, Vitor, Lukyta)
+* Criar media kit - (JP, Vitor, Lukyta, Mari)
 ***
