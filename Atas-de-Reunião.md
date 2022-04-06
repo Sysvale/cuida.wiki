@@ -11,6 +11,7 @@
 * [15/12/2021](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#15122021)
 * [25/01/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#25012022)
 * [03/03/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#03032022)
+* [06/04/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#06042022)
 ***
 
 ## 19/01/2021
