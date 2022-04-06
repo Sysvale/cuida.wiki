@@ -194,3 +194,19 @@
 * Ficou decidido estudar o material sobre voz e tom;
 * Publicar o componente de loading no cuida;
 ***
+
+## 06/04/2022
+
+### Pauta
+
+* Discutimos sobre voz e tom e media kit;
+* Discutimos sobre a entrega do componente loading;
+
+### Deliberações
+
+* Recomendações de uso de acordo com o arquétipo (Mari)
+* Criar o manual de uso do logo (JP)
+* Componente de loading (Adson)
+* Criar media kit - (Mari)
+* Subir componente de loading (Adson)
+***
