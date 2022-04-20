@@ -12,6 +12,7 @@
 * [25/01/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#25012022)
 * [03/03/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#03032022)
 * [06/04/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#06042022)
+* [20/04/2022](https://github.com/Sysvale/cuida/wiki/Atas-de-Reunião#20042022)
 ***
 
 ## 19/01/2021
@@ -209,4 +210,21 @@
 * Criar o manual de uso do logo (JP e Vitor)
 * Componente de loading (Adson, Hosana, Patrícia e Lukyta)
 * Criar media kit - (JP, Vitor, Lukyta, Mari)
+***
+
+## 20/04/2022
+
+### Pauta
+
+* Apresentação do manual de uso do logo;
+* Apresentação do componente EliaGrid (desenvolvido por Eliaquim);
+* Discussão sobre problema de configuração do ESLint;
+
+### Deliberações
+
+* Atividades que envolvam membros de férias ficam suspensas até o fim das respectivas férias;
+* Criar media kit - (JP, Vitor, Lukyta)
+* Adicionar o EliaGrid ao Cuida (Lukyta, Eliaquim)
+* Configurar ESLint corretamente nas máquinas locais (Adson, Hosana, Lukyta);
+* Avaliar viabilidade da implementação do TS no Cuida / Montar plano de implementação (Adson).
 ***
