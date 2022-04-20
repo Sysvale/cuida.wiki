@@ -223,8 +223,8 @@
 ### Deliberações
 
 * Atividades que envolvam membros de férias ficam suspensas até o fim das respectivas férias;
-* Criar media kit - (JP, Vitor, Lukyta)
-* Adicionar o EliaGrid ao Cuida (Lukyta, Eliaquim)
+* Criar media kit - (JP, Vitor, Lukyta);
+* Adicionar o EliaGrid ao Cuida (Lukyta, Eliaquim);
 * Configurar ESLint corretamente nas máquinas locais (Adson, Hosana, Lukyta);
 * Avaliar viabilidade da implementação do TS no Cuida / Montar plano de implementação (Adson).
 ***
