@@ -235,13 +235,13 @@
 
 * Apresentação do desenvolvimento de Brand guidelines;
 * Discutimos sobre Brand guidelines e inspirações;
-* Discutimos sobre demandas internas;
+* Discutimos sobre demandas internas.
 
 ### Deliberações
 
 * Configurar ESLint corretamente nas máquinas locais (Adson, Hosana, Lukyta);
 * Avaliar viabilidade da implementação do TS no Cuida / Montar plano de implementação (Adson);
-* Criar documentação de "má utilização" do logo (Jone e Vítor)
-* Criar o exemplo de clearspacing (Jone e Vítor)
-* Criar documentação de Brand guidelines no Figma (Rafa)
+* Criar documentação de "má utilização" do logo (Jone e Vítor);
+* Criar o exemplo de clearspacing (Jone e Vítor);
+* Criar documentação de Brand guidelines no Figma (Rafa).
 ***
