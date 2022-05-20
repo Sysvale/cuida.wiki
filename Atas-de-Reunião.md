@@ -235,8 +235,7 @@
 ### Pauta
 
 * Apresentação do desenvolvimento de Brand guidelines;
-* Discutimos sobre Brand guidelines e inspirações;
-* Discutimos sobre demandas internas.
+* Discussão sobre próximas atividades;
 
 ### Deliberações
 
@@ -245,4 +244,20 @@
 * Criar documentação de "má utilização" do logo (Jone e Vítor);
 * Criar o exemplo de clearspacing (Jone e Vítor);
 * Criar documentação de Brand guidelines no Figma (Rafa).
+***
+
+
+## 20/05/2022
+
+### Pauta
+
+* Apresentação do "Dos e Dont's" do guia de marca;
+* Discutimos sobre Brand guidelines e inspirações;
+* Discutimos sobre demandas internas.
+
+### Deliberações
+
+* Ficou decidido estudar o material sobre voz e tom;
+* Adicionar o EliaGrid ao Cuida (Lukyta, Eliaquim);
+* Criar documentação do sys-show (Pati)
 ***
